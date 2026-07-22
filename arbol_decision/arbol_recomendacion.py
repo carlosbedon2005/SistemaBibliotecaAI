@@ -210,12 +210,13 @@ class ArbolDecisionLibros:
                     break
             
             if respuesta_encontrada is None:
+            
                 # Si no hay preferencia, tomar la primera opción
                 respuesta_encontrada = list(opciones.keys())[0]
             
             nodo = opciones[respuesta_encontrada]
         
-        return nodo['recomendacion']
+        return nodo['recomendacion']    
 
 
 # ============================================
